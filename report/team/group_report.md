@@ -33,7 +33,7 @@ Checker trên `work_noisy.xml` báo 3 ERROR và 1 REVIEW (`reports/noisy`). Đ�
 
 ### Bản before
 
-`exports/before/` gộp từ export CVAT của hai người bằng `work/merge_exports.py` (mỗi ảnh lấy từ người phụ trách). Checker `reports/before`: 20 ảnh, 41 box, 7 skeleton, **0 ERROR**, 8 REVIEW đều là `R_PENDING` của box trẻ đã bật `can_review`.
+`exports/before/` gộp từ export CVAT của hai người bằng script gộp (mỗi ảnh lấy từ người phụ trách; phiên bản có test nằm ở `src/oms_tools/merge_exports.py`, xem `src/README.md`). Checker `reports/before`: 20 ảnh, 41 box, 7 skeleton, **0 ERROR**, 8 REVIEW đều là `R_PENDING` của box trẻ đã bật `can_review`.
 
 ### Đối chiếu hai lượt gán độc lập
 
