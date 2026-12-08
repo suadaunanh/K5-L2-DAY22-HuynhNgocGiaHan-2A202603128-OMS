@@ -3,8 +3,8 @@
 ## Thông tin nhóm
 
 - Tên nhóm: HuynhNgocGiaHan-2A202603128
-- Level và ca: L2, ca <sáng (class-a) / chiều (class-b)>
-- Mã gói đề: <class-a-student / class-b-student>
+- Level và ca: L2, ca sáng (class-a)
+- Mã gói đề: class-a-student
 - URL fork: https://github.com/suadaunanh/K5-L2-DAY22-HuynhNgocGiaHan-2A202603128-OMS
 
 ## Thành viên
